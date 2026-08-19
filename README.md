@@ -23,16 +23,16 @@ My contribution was architecting and implementing five core domains that togethe
 
 ### 1. Rendering of Bricks
 - **Complete Visual Representation**: Procedurally generated, scalable SVG paths that dynamically wrap React components.
-- **Advanced Path Generation**: The `BrickOutlineGenerator` converts input metrics into precise SVG path commands with calculated corners, V-notches, and H-notches, adapting dynamically to nested cavities.
-- **React View Layer**: Utilized Higher-Order Components (`BrickViewFixed` and `BrickViewInput`) to flawlessly handle resizing text labels and user input (using `ResizeObserver`) without expensive React reconciliations.
+- **Advanced Path Generation**: The `BrickOutlineGenerator` converts input metrics into precise SVG path commands with calculated corners ,notches, and stroke-width.
+- **React View Layer**: Utilized Higher-Order Components (`BrickViewFixed` and `BrickViewInput`) to flawlessly handle resizing text labels and user input (using `ResizeObserver`).
 
 ### 2. Brick Palette
-- **High-Performance Dragging**: Implemented high-performance drag-and-drop utilizing `interact.js` to bypass heavy React lifecycles, enabling a smooth 60fps experience.
-- **Configuration & Previews**: Rendered sterile, lightweight visual previews driven by a robust configuration object mapping system IDs.
+- **High-Performance Dragging**: Implemented high-performance drag-and-drop utilizing `interact.js` to bypass heavy React lifecycles, enabling a smooth experience.
+- **Configuration & Previews**: Rendered lightweight visual previews driven by a robust configuration object mapping system IDs.
 - **Instant Feedback**: Developed a `DragGhost` micro-animation for immediate interaction feedback.
 
 ### 3. Workspace & Layout Engine
-- **Two-Pass Layout Engine**: The most critical architectural achievement, computing the Tower in two highly optimized passes.
+- **Two-Pass Layout Engine**: The most critical architectural achievement was computing the Tower in two highly optimized passes.
 - **Bottom-Up Bounds Calculation**: Processes deepest nested bricks first, measuring raw pixel dimensions via DOM layout effects so parents perfectly wrap children.
 - **Top-Down Position Calculation**: Follows bounds computation to calculate absolute coordinate positions down the statement and argument sub-trees.
 - **Workspace Bookkeeping**: Dictionary of Towers tracking distinct visual structures, guarded against visual artifacts until layout completion.
@@ -71,7 +71,7 @@ User Drag → QuadTree Collision Check → AST Merge/Sever → Two-Pass Layout C
 - [Weekly Blogs](https://www.sugarlabs.org/authors/syed-khubayb-ur-rahman) - Complete archive of my weekly progress updates throughout the summer.
 
 ## Acknowledgments
-Special thanks to my Mentors Anindya Kundu and Safwan Sayeed for their continued feedback, architecture reviews, and guidance throughout the summer. This project represents months of intense architectural design, continuous refactoring, and collaboration to build a robust visual program builder for Music Blocks v4.
+Special thanks to my Mentors Anindya Kundu and Safwan Sayeed for their continued feedback, architecture reviews, and guidance throughout the summer. This project represents months of intense architectural design, continuous refactoring, and collaboration to build a robust visual masonry for Music Blocks v4.
 
 Thanks also to Devin Ulibarri, Walter Bender, and the entire [Sugar Labs](https://github.com/sugarlabs) community for this incredible opportunity.
 

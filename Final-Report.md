@@ -1,4 +1,4 @@
-# Final Report: GSoC 2026 - Music Blocks v4 Program Builder
+# Final Report: GSoC 2026 - Music Blocks v4 
 
 <div align="center">
   <img src="./images/GSOC.webp" width="200" alt="GSoC" />
