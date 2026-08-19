@@ -1,4 +1,5 @@
-# Final Report: GSoC 2026 - Music Blocks v4 
+
+# [Music Blocks v4](https://github.com/sugarlabs/musicblocks-v4) - GSoC 2026 Project [@SugarLabs](https://github.com/sugarlabs)
 
 <div align="center">
   <img src="./images/GSOC.webp" width="200" alt="GSoC" />
