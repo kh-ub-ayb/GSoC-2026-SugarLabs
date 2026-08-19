@@ -155,6 +155,13 @@ To restore a program, the system reconstructs blank Brick instances based on the
 
 ---
 
+## Final Result
+<div align="center">
+  <img src="./images/Final-Product.png" alt="Final Result: Masonry Visual Programming Interface" />
+  <br />
+  <em>The fully functional Masonry Visual Programming Interface in action</em>
+</div>
+
 ## Acknowledgments
 
 Special thanks to my mentors Anindya Kundu  and Safwan Sayeed for their continued feedback, architecture reviews, and guidance throughout the summer. Thanks also to Devin Ulibarri, Walter Bender, and the entire Sugar Labs community for this incredible opportunity to contribute to Music Blocks v4.

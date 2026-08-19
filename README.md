@@ -71,6 +71,13 @@ User Drag → QuadTree Collision Check → AST Merge/Sever → Two-Pass Layout C
 - [Final Report](./Final-Report.md) - Detailed breakdown of the architecture, features, and images.
 - [Weekly Blogs](https://www.sugarlabs.org/authors/syed-khubayb-ur-rahman) - Complete archive of my weekly progress updates throughout the summer.
 
+## Final Result
+<div align="center">
+  <img src="./images/Final-Product.png" alt="Final Result: Masonry Visual Programming Interface" />
+  <br />
+  <em>The fully functional Masonry Visual Programming Interface in action</em>
+</div>
+
 ## Acknowledgments
 Special thanks to my Mentors Anindya Kundu and Safwan Sayeed for their continued feedback, architecture reviews, and guidance throughout the summer. This project represents months of intense architectural design, continuous refactoring, and collaboration to build a robust visual masonry for Music Blocks v4.
 
