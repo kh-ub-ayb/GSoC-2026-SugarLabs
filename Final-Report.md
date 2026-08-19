@@ -36,6 +36,7 @@ We established three primary model categories:
 The `BrickOutlineGenerator` class converts input metrics (stroke width, widget dims, param arg dims, etc.) into precise SVG path commands (M, L, A, Z). It calculates corners with precise radii, generates V-notches and H-notches for connections, and dynamically adapts the path structure to wrap around nested cavities.
 
 ![Notch with stroke width](./images/notch-strokewidth.png)
+
 ![Storybook Sample](./images/storybook-sample-notch.png)
 
 ### 1.3 React View Layer
@@ -46,17 +47,24 @@ The rendering is integrated through a Higher-Order Component structure.
 Deals with the presentation of display widgets natively in the DOM, stretching the SVG boundaries instantly to fit text labels across value, expression, and statement bricks.
 
 ![Value Display Widget](./images/storybook-value-display-widget.png)
+
 ![Expression With Params](./images/storybook-expression-with-params.png)
+
 ![Statement Without Nesting](./images/storybook-statement-without-nesting.png)
+
 ![Statement With Nesting](./images/storybook-statement-with-nesting.png)
 
 **BrickViewInput Component**  
 Accounts for dynamically resizing user input (using `ResizeObserver`) and seamlessly stretches the SVG path around the input without expensive React reconciliations.
 
 ![Value - Textbox](./images/storybook-value-textbox.png)
+
 ![Value - Numberbox](./images/storybook-value-numberbox.png)
+
 ![Value - Toggle](./images/storybook-value-toggle.png)
+
 ![Value - Slider](./images/storybook-value-slider.png)
+
 ![Value - Select](./images/storybook-value-select.png)
 
 ---
@@ -93,7 +101,9 @@ The engine iterates through the tree to establish a topological height array (re
 Once every node has accurately computed bounds, the engine starts at the root node and calculates absolute coordinate positions down the Statement and Argument sub-trees.
 
 ![Tower 1](./images/tower-1.png)
+
 ![Tower 2](./images/tower-2.png)
+
 ![Tower 3](./images/tower-3.png)
 
 To prevent visual artifacts, Bricks are guarded to remain invisible until their final correct layout positions are atomically calculated and committed. 
@@ -114,6 +124,7 @@ During dragging, `resolveCandidateConnection` searches the QuadTree around the c
 - Upon releasing the drag, the AST absorbs the node and triggers a satisfying CSS pulse animation.
 
 ![Connection Preview 1](./images/connection-preview-1.png)
+
 ![Connection Preview 2](./images/connection-preview-2.png)
 
 ### 4.3 Disconnection Feedback and Drag Logic
@@ -122,6 +133,7 @@ When tearing a Brick away from an AST stack:
 - The drag logic handles edge cases (like collapsing cavities), rips the sub-tree from the parent structure, and spawns it as a brand-new free-floating Tower seamlessly tracking the user's cursor.
 
 ![Disconnection Preview 1](./images/disconnection-preview-1.png)
+
 ![Disconnection Preview 2](./images/disconnection-preview-2.png)
 
 ---
